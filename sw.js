@@ -1,5 +1,5 @@
 // Raya consultant platform — offline cache (works 100% offline once warmed)
-const V = 'rc-202612021325-cb674cb7af';
+const V = 'rc-202612021345-fca36476ff';
 // the app shell + everything the first screen needs: saved at install, one missing file never blocks the install
 const CORE = ['./', './index.html', './config.js', './manifest.webmanifest', './img/icon-192.png', './img/icon-512.png', './img/icon-maskable-512.png', './img/raya-logo-white.png', './offline-files.json'];
 const CFG = './config.js';
